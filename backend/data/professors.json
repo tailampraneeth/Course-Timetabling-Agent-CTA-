@@ -1,0 +1,122 @@
+[
+  {
+    "id": "P01",
+    "name": "Dr. Arun Sharma",
+    "seniority": 10,
+    "preferences": [
+      "DBMS",
+      "OS"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P02",
+    "name": "Dr. Meera Nair",
+    "seniority": 9,
+    "preferences": [
+      "AI",
+      "ML"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P03",
+    "name": "Dr. Suresh Kumar",
+    "seniority": 8,
+    "preferences": [
+      "CN",
+      "OS"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P04",
+    "name": "Dr. Priya Iyer",
+    "seniority": 7,
+    "preferences": [
+      "DS",
+      "ALGO"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P05",
+    "name": "Prof. Ravi Menon",
+    "seniority": 6,
+    "preferences": [
+      "MATH",
+      "DBMS"
+    ],
+    "max_load": 4
+  },
+  {
+    "id": "P06",
+    "name": "Prof. Lakshmi S",
+    "seniority": 5,
+    "preferences": [
+      "AI",
+      "DS"
+    ],
+    "max_load": 4
+  },
+  {
+    "id": "P07",
+    "name": "Dr. Vijay Rao",
+    "seniority": 9,
+    "preferences": [
+      "ML",
+      "ALGO"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P08",
+    "name": "Prof. Anitha G",
+    "seniority": 4,
+    "preferences": [
+      "CN",
+      "MATH"
+    ],
+    "max_load": 4
+  },
+  {
+    "id": "P09",
+    "name": "Dr. Rajesh T",
+    "seniority": 8,
+    "preferences": [
+      "DBMS",
+      "CN"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P10",
+    "name": "Prof. Sindhu M",
+    "seniority": 3,
+    "preferences": [
+      "DS",
+      "OS"
+    ],
+    "max_load": 4
+  },
+  {
+    "id": "P11",
+    "name": "Dr. Kiran Pai",
+    "seniority": 7,
+    "preferences": [
+      "ML",
+      "AI"
+    ],
+    "max_load": 3
+  },
+  {
+    "id": "P12",
+    "name": "Prof. Deepa R",
+    "seniority": 2,
+    "preferences": [
+      "MATH",
+      "ALGO"
+    ],
+    "max_load": 4
+  }
+]

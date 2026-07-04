@@ -1,0 +1,110 @@
+.page { display: flex; flex-direction: column; gap: 28px; }
+.header {}
+.title { font-family: var(--font-mono); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+.desc { font-size: 13px; color: var(--muted); }
+
+.notice {
+  background: #2a2200;
+  border: 1px solid #5a4400;
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-size: 13px;
+  color: var(--warn);
+}
+
+.section {}
+.sectionTitle {
+  font-size: 14px; font-weight: 600; margin-bottom: 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.selCount {
+  font-family: var(--font-mono); font-size: 11px;
+  color: var(--accent); background: var(--surface2);
+  padding: 2px 8px; border-radius: 20px;
+}
+
+.algoGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.algoCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+.algoCard:hover { border-color: var(--accent); }
+.algoSelected { border-color: var(--accent); background: var(--surface2); }
+.algoHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.algoLabel { font-size: 13px; font-weight: 600; }
+.algoTag { font-size: 10px; font-family: var(--font-mono); font-weight: 700; }
+.algoDesc { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.selectedIndicator {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 2px;
+}
+
+.branchFilters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.branchBtn {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text);
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.branchBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+.sectionGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+.sectionCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: center;
+}
+.sectionCard:hover { border-color: var(--accent); }
+.sectionSelected { border-color: var(--accent); background: #1a2540; }
+.sectionId { font-family: var(--font-mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+.sectionBranch { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.sectionSubjects { font-size: 11px; color: var(--muted); }
+
+.error {
+  background: #2a1010;
+  border: 1px solid #5a2020;
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #ef4444;
+}
+
+.progressBar {
+  height: 4px;
+  background: var(--surface2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 0.4s;
+}
+
+.generateBtn {
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 32px;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 700;
+  align-self: flex-start;
+  transition: opacity 0.2s;
+}
+.generateBtn:hover { opacity: 0.85; }
+.generateBtn:disabled { opacity: 0.5; cursor: not-allowed; }

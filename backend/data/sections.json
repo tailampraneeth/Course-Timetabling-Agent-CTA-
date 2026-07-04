@@ -1,0 +1,156 @@
+[
+  {
+    "id": "AIML-A",
+    "branch": "AIML",
+    "subjects": [
+      "AI",
+      "ML",
+      "DS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "AIML-B",
+    "branch": "AIML",
+    "subjects": [
+      "AI",
+      "ML",
+      "DS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "AIML-C",
+    "branch": "AIML",
+    "subjects": [
+      "AI",
+      "ML",
+      "DS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "CS-A",
+    "branch": "CS",
+    "subjects": [
+      "DS",
+      "ALGO",
+      "OS",
+      "CN",
+      "DBMS"
+    ]
+  },
+  {
+    "id": "CS-B",
+    "branch": "CS",
+    "subjects": [
+      "DS",
+      "ALGO",
+      "OS",
+      "CN",
+      "DBMS"
+    ]
+  },
+  {
+    "id": "CS-C",
+    "branch": "CS",
+    "subjects": [
+      "DS",
+      "ALGO",
+      "OS",
+      "CN",
+      "DBMS"
+    ]
+  },
+  {
+    "id": "CS-D",
+    "branch": "CS",
+    "subjects": [
+      "DS",
+      "ALGO",
+      "OS",
+      "CN",
+      "DBMS"
+    ]
+  },
+  {
+    "id": "IT-A",
+    "branch": "IT",
+    "subjects": [
+      "CN",
+      "OS",
+      "DBMS",
+      "DS",
+      "MATH"
+    ]
+  },
+  {
+    "id": "IT-B",
+    "branch": "IT",
+    "subjects": [
+      "CN",
+      "OS",
+      "DBMS",
+      "DS",
+      "MATH"
+    ]
+  },
+  {
+    "id": "IT-C",
+    "branch": "IT",
+    "subjects": [
+      "CN",
+      "OS",
+      "DBMS",
+      "DS",
+      "MATH"
+    ]
+  },
+  {
+    "id": "DSE-A",
+    "branch": "DSE",
+    "subjects": [
+      "AI",
+      "ML",
+      "DBMS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "DSE-B",
+    "branch": "DSE",
+    "subjects": [
+      "AI",
+      "ML",
+      "DBMS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "DSE-C",
+    "branch": "DSE",
+    "subjects": [
+      "AI",
+      "ML",
+      "DBMS",
+      "ALGO",
+      "MATH"
+    ]
+  },
+  {
+    "id": "DSE-D",
+    "branch": "DSE",
+    "subjects": [
+      "AI",
+      "ML",
+      "DBMS",
+      "ALGO",
+      "MATH"
+    ]
+  }
+]

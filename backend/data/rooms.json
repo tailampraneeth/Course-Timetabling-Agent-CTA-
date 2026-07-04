@@ -1,0 +1,50 @@
+[
+  {
+    "id": "R101",
+    "capacity": 70
+  },
+  {
+    "id": "R102",
+    "capacity": 65
+  },
+  {
+    "id": "R103",
+    "capacity": 60
+  },
+  {
+    "id": "R104",
+    "capacity": 75
+  },
+  {
+    "id": "R105",
+    "capacity": 65
+  },
+  {
+    "id": "R201",
+    "capacity": 70
+  },
+  {
+    "id": "R202",
+    "capacity": 60
+  },
+  {
+    "id": "R203",
+    "capacity": 65
+  },
+  {
+    "id": "R204",
+    "capacity": 70
+  },
+  {
+    "id": "R205",
+    "capacity": 60
+  },
+  {
+    "id": "R301",
+    "capacity": 80
+  },
+  {
+    "id": "R302",
+    "capacity": 75
+  }
+]

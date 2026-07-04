@@ -1,0 +1,143 @@
+.page { display: flex; flex-direction: column; gap: 20px; }
+
+.empty {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 12px; min-height: 300px;
+  color: var(--muted); text-align: center;
+}
+.emptyIcon { font-size: 48px; opacity: 0.3; }
+
+.header {}
+.titleRow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.title { font-family: var(--font-mono); font-size: 20px; font-weight: 700; }
+
+.algoBadge {
+  font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+  background: var(--surface2); border: 1px solid var(--border);
+  padding: 3px 10px; border-radius: 20px; color: var(--accent);
+}
+
+.statusBadge {
+  font-size: 12px; font-weight: 600;
+  padding: 3px 10px; border-radius: 20px;
+}
+.ok { background: #0f2a1a; color: #22c55e; }
+.warn { background: #2a1a0f; color: #f59e0b; }
+
+.statsBar {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+}
+
+.statChip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  display: flex; align-items: center; gap: 6px;
+}
+.statIcon { font-size: 12px; color: var(--muted); }
+.statVal { font-family: var(--font-mono); font-size: 14px; font-weight: 700; color: var(--text); }
+.statLbl { font-size: 11px; color: var(--muted); }
+
+.exportBtn {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: auto;
+  transition: all 0.15s;
+}
+.exportBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+.tabs {
+  display: flex; flex-wrap: wrap; gap: 6px;
+}
+
+.tab {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--muted);
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.tab:hover { border-color: var(--accent); color: var(--text); }
+.tabActive { background: var(--surface2); border-color: var(--accent); color: var(--accent); }
+
+.gridWrapper { overflow-x: auto; }
+
+.grid {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 700px;
+}
+
+.periodHead {
+  width: 60px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  text-align: center;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dayHead {
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.periodCell {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  padding: 6px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.cell {
+  padding: 4px;
+  border: 1px solid var(--border);
+  min-width: 130px;
+  height: 72px;
+  vertical-align: top;
+}
+
+.cellContent {
+  background: var(--surface);
+  border-left: 3px solid;
+  border-radius: 6px;
+  padding: 6px 8px;
+  height: 100%;
+  overflow: hidden;
+}
+.cellSubject { font-family: var(--font-mono); font-size: 11px; font-weight: 700; }
+.cellName { font-size: 11px; color: var(--muted); margin-top: 1px; }
+.cellProf { font-size: 11px; color: var(--text); margin-top: 2px; }
+.cellRoom { font-family: var(--font-mono); font-size: 10px; color: var(--muted); margin-top: 1px; }
+
+.emptyCell {
+  color: var(--border);
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+}
+
+.legendSection {}
+.legendTitle { font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+.legendGrid { display: flex; flex-wrap: wrap; gap: 10px; }
+.legendItem { display: flex; align-items: center; gap: 8px; }
+.legendDot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.legendCode { font-family: var(--font-mono); font-size: 11px; color: var(--text); font-weight: 700; }
+.legendName { font-size: 12px; color: var(--muted); }

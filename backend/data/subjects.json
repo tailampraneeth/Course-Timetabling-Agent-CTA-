@@ -1,0 +1,50 @@
+[
+  {
+    "id": "AI",
+    "name": "Artificial Intelligence",
+    "sessions_per_week": 3,
+    "enrolment": 60
+  },
+  {
+    "id": "ML",
+    "name": "Machine Learning",
+    "sessions_per_week": 3,
+    "enrolment": 55
+  },
+  {
+    "id": "DS",
+    "name": "Data Structures",
+    "sessions_per_week": 4,
+    "enrolment": 65
+  },
+  {
+    "id": "ALGO",
+    "name": "Algorithms",
+    "sessions_per_week": 3,
+    "enrolment": 60
+  },
+  {
+    "id": "DBMS",
+    "name": "Database Management",
+    "sessions_per_week": 3,
+    "enrolment": 58
+  },
+  {
+    "id": "OS",
+    "name": "Operating Systems",
+    "sessions_per_week": 3,
+    "enrolment": 62
+  },
+  {
+    "id": "CN",
+    "name": "Computer Networks",
+    "sessions_per_week": 3,
+    "enrolment": 57
+  },
+  {
+    "id": "MATH",
+    "name": "Discrete Mathematics",
+    "sessions_per_week": 3,
+    "enrolment": 70
+  }
+]

@@ -1,0 +1,130 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+.header { }
+.title { font-family: var(--font-mono); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+.desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.panelTitle {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.count {
+  background: var(--surface2);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 1px 8px;
+  border-radius: 20px;
+}
+
+.profList, .subjectList { display: flex; flex-direction: column; gap: 8px; }
+
+.profCard {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.profHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.profName { font-size: 13px; font-weight: 500; }
+.seniorityBadge {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 20px;
+  color: var(--accent);
+}
+.profMeta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--muted); }
+.profId { font-family: var(--font-mono); }
+.prefList { flex: 1; }
+.load {}
+
+.subjectCard {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.subjectHeader { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.subjectCode { font-family: var(--font-mono); font-size: 12px; color: var(--accent); font-weight: 700; }
+.sessions { font-size: 11px; color: var(--muted); }
+.subjectName { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+.enrolment { font-size: 11px; color: var(--muted); }
+
+.actions { }
+.runBtn {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+.runBtn:hover { opacity: 0.85; }
+.runBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.resultSection { display: flex; flex-direction: column; gap: 20px; }
+.resultTitle { font-size: 15px; font-weight: 600; }
+
+.allocGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.allocCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.allocSubject { font-size: 13px; font-weight: 600; color: var(--text); }
+.allocArrow { font-size: 12px; color: var(--muted); }
+.allocProf { font-size: 13px; color: var(--accent); }
+.allocIds { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10px; color: var(--muted); margin-top: 4px; }
+
+.loadSection {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.loadTitle { font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+.loadBars { display: flex; flex-direction: column; gap: 8px; }
+.loadRow { display: flex; align-items: center; gap: 10px; }
+.loadName { font-size: 12px; width: 160px; flex-shrink: 0; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.loadBar { flex: 1; height: 6px; background: var(--surface2); border-radius: 3px; overflow: hidden; }
+.loadFill { height: 100%; border-radius: 3px; transition: width 0.5s; }
+.loadCount { font-family: var(--font-mono); font-size: 11px; color: var(--muted); width: 36px; text-align: right; }
+
+.nextBtn {
+  background: #22c55e;
+  color: #000;
+  padding: 10px 24px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  align-self: flex-start;
+  transition: opacity 0.2s;
+}
+.nextBtn:hover { opacity: 0.85; }
+
+@media (max-width: 700px) {
+  .grid2 { grid-template-columns: 1fr; }
+}
